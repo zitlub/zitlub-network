@@ -1,0 +1,11 @@
+{
+  "Blocks": [
+    {
+      "height": 0,
+      "previous_hash": "GENESIS",
+      "hash": "8c3a2be3b6593319e63823200831d2bb681aaf9db01bae17aca1b678054841e8",
+      "timestamp": "2026-12-10T14:49:42.743753395Z",
+      "transactions": []
+    }
+  ]
+}

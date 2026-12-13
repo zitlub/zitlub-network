@@ -68,6 +68,12 @@ func (bc *Blockchain) ValidateChain() error {
 	}
 
 	for i, block := range bc.Blocks {
+		for _, tx := range block.Transactions {
+			if err := tx.Validate(); err != nil {
+				return errors.New("transaksi dalam block tidak valid: " + err.Error())
+			}
+		}
+
 		hash, err := block.CalculateHash()
 		if err != nil {
 			return err
